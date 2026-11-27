@@ -20,7 +20,7 @@ Currently learning: systems design, distributed systems fundamentals, quantitati
 BSc Computer Science + Statistics, Massey University (2025–2027)
 GPA: 8.9
 
-Open to internship opportunities in NZ, AU, or remote - summer 2026/27.
+Summer 2026/27: interning at Gallagher Security
 
 ---
 
